@@ -1,0 +1,13 @@
+Huffman encoding is a lossless data compression algorithm.
+The algorithm assigns shorter binary codes to more frequent characters
+and longer codes to less frequent characters.
+
+This results in optimal prefix-free codes that minimize the total
+number of bits needed to represent the original data.
+
+For example, in this very file:
+- Common characters like 'e', 'a', 't' get short codes (e.g. 2-3 bits)
+- Rare characters like 'z', 'x', 'q' get longer codes (e.g. 6-7 bits)
+
+This file is used to test the Huffman File Compression Tool.
+Original author: Pawan Lavate | Walchand College of Engineering, Sangli.
